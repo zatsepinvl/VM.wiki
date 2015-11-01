@@ -1,7 +1,9 @@
 ## Module sctucture
 
 ### 1. Constants
- Header: `.constant`
+ Header: 
+
+`.constant`
  
 Body: 
 
@@ -9,12 +11,9 @@ Body:
 
 Example: 
 
-`.constant
-
-number:21
-
-string:superString
-
+`.constant    
+number:21    
+string:superString    
 bool:true`
 
 ***
