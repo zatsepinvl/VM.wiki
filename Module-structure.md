@@ -1,4 +1,5 @@
 ## Module sctucture
 
 ### 1. Constants
- `.constant`
+ Header: `.constant`
+ Body: `<type>:<value>`
