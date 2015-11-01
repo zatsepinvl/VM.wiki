@@ -11,9 +11,9 @@ Body:
 
 Example: 
 
-`.constant    
-number:21    
-string:superString    
+` .constant
+number:21
+string:"superString"
 bool:true`
 
 ***
