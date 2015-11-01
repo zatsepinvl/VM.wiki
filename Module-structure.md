@@ -2,6 +2,7 @@
 
 ### 1. Constants
  Header: `.constant`
- Body: `<type>:<value>`
+ 
+Body: `<type>:<value>`
 
 ***
