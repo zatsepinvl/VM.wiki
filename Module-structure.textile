@@ -11,6 +11,9 @@ Body:
 
 Example: 
 
-`for(int i=0; i<+10; i++){} `
+`  .constant 
+number:21   
+string:"superString"    
+bool:true   `
 
 ***
