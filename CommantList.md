@@ -1,13 +1,13 @@
-Command List: ("id" means identifier in appropriate memory-table)
+# Command List: ("id" means identifier in appropriate memory-table)
 
-# General
+### General
 * **`PushConst <id>`** push constant into the stack;
 * **`LoadVar <id>`**  pop value from stack and assign it to the varialbe;
 * **`PushVar <id>`** push variable into the stack;
 
 ***
 
-## Math
+### Math
 * **`Add 0`** pop two values from the stack, add it and push back;
 * **`Mult 0`** pop two values from the stack, multiply it and push back;
 * **`Subt 0`** pop two values from the stack, subtract the second from the first and push back into the stack; 
