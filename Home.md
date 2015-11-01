@@ -1,2 +1,2 @@
 Welcome to the VM wiki!
-* [Command List](https://github.com/zatsepinvl/VM/wiki/CommandList)
+* [Command List](https://github.com/zatsepinvl/VM/wiki/Command-List)
