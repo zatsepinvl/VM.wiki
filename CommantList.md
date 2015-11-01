@@ -1,5 +1,5 @@
 ## Command List: 
-("id" means identifier in appropriate memory-table)
+> ("id" means identifier in appropriate memory-table)
 
 ### General
 * **`PushConst <id>`** push constant into the stack;
