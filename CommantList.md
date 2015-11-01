@@ -1,6 +1,6 @@
 Command List: ("id" means identifier in appropriate memory-table)
 
-## General
+# General
 * **`PushConst <id>`** push constant into the stack;
 * **`LoadVar <id>`**  pop value from stack and assign it to the varialbe;
 * **`PushVar <id>`** push variable into the stack;
