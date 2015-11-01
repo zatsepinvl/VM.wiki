@@ -3,9 +3,13 @@
 ### 1. Constants
  Header: `.constant`
  
-Body: `<type>:<value>`
+Body: 
 
-Example: `.constant
+`<type>:<value>`
+
+Example: 
+
+`.constant
 
 number:21
 
