@@ -1,5 +1,5 @@
 ## Module sctucture
 
 ### 1. Constants
-`.constant`
-`<type> <value>`
+> .constant
+> <type> <value>
