@@ -1,5 +1,5 @@
 Command List: ("id" means identifier in appropriate memory-table)
-* **`PushConst <id>`** push constant into the stack;
+* ## **`PushConst <id>`** push constant into the stack;
 
 ***
 
