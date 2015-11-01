@@ -1,5 +1,5 @@
 Command List: ("id" means identifier in appropriate memory-table)
-* `PushConst <id> //Push constant into the stack;`
+* `PushConst <id>` Push constant into the stack;
 * LoadVar <id>  //Pop value from stack and assign it to the varialbe;
 * PushVar <id> //Push variable into the stack;
 * Add 0 //Pop two values from the stack, add it and push back;
