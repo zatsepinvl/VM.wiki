@@ -2,7 +2,7 @@
 > ("id" means identifier in an appropriate memory-table)
 
 ### General
-* **`PushConst <id>`** _push constant into the stack;_
+* > **`PushConst <id>`** _push constant into the stack;_
 * **`LoadVar <id>`**  _pop value from stack and assign it to the varialbe;_
 * **`PushVar <id>`** push variable into the stack;
 
