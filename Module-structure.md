@@ -14,6 +14,10 @@ Example:
 `  .constant 
 number:21   
 string:"superString"    
-bool:true   `
+bool:true  
+for(int i=0; i<+10; i++)
+{
+
+} `
 
 ***
