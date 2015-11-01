@@ -2,4 +2,4 @@
 
 ### 1. Constants
  `.constant
- <type> <value>`
+<type> <value>`
