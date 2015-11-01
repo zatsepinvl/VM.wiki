@@ -1,3 +1,2 @@
 Welcome to the VM wiki!
-    ssdfsdf
-***
+1. [Command List](https://github.com/zatsepinvl/VM/wiki/CommantList)
