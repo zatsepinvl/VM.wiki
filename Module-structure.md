@@ -50,3 +50,24 @@ Example:
     2: Return 0
 
 ***
+
+### 4. Functions
+ Header: 
+
+`.function`
+ 
+Body: 
+
+`<id function>: <entry point>`
+
+Example: 
+
+    .code    
+    0: PushConst 0
+    1: LoadVar 0
+    2: Return 0
+    4: Call 0
+    .entrypoint
+    4
+
+***
