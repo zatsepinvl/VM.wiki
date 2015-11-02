@@ -58,7 +58,7 @@ Example:
  
 Body: 
 
-`<id function>: <entry point>:<arguments count>:<local variable count>`
+`<id function>: <entry point>:<arguments count>:<local variables count>`
 
 Example:
 
