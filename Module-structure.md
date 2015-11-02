@@ -7,14 +7,14 @@
  
 Body: 
 
-`<type>:<value>`
+`<id>: <type>:<value>`
 
 Example: 
 
     .constant     
-    number:21
-    string:"superString"
-    bool:true`
+    0: number:21
+    1: string:"superString"
+    2: bool:true`
 
 ***
 
@@ -31,5 +31,22 @@ Example:
 
     .variable     
     2
+
+***
+### 3. Code
+ Header: 
+
+`.code`
+ 
+Body: 
+
+`<id command>: <command> <argument>`
+
+Example: 
+
+    .code    
+    0: PushConst 0
+    1: LoadVar 0
+    2: Return 0
 
 ***
