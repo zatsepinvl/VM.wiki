@@ -58,9 +58,17 @@ VM code:
 
 JS code:
 
+    A();
     function A()
     {
        var a = 1;
     }
     
 VM code:
+    .const
+    0: number:1
+    .variable
+    0
+    .code
+    0: Call 0
+    1: 
