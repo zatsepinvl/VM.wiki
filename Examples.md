@@ -1,6 +1,9 @@
-**JavaScript**
 **1.**
+Code on JS:
+
     var a = 1+4;
+
+VM code:
 
     .constant    
     0 number:1    
