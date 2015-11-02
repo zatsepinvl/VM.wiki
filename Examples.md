@@ -1,4 +1,4 @@
-**1.**
+**1. Simple Math**
 
 JS code:
 
@@ -23,7 +23,7 @@ VM code:
 
 ***
 
-**2.**
+**2. Simple Math**
 
 JS code:
 
@@ -51,3 +51,16 @@ VM code:
     9: Return 0
     .entrypoint
     0 
+
+***
+
+**3. Function call**
+
+JS code:
+
+    function A()
+    {
+       var a = 1;
+    }
+    
+VM code:
