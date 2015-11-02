@@ -17,3 +17,21 @@ Example:
     bool:true`
 
 ***
+
+## Module sctucture
+
+### 2. Variables
+ Header: 
+
+`.variable`
+ 
+Body: 
+
+`<number of variable in global context>`
+
+Example: 
+
+    .variable     
+    2
+
+***
