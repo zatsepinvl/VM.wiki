@@ -6,7 +6,7 @@
 * **`InitVar <id>`** _initialize variable in VM memory;_
 * **`LoadVar <id>`**  _pop value from stack and assign it to the varialbe;_
 * **`PushVar <id>`** _push variable into the stack;_
-* **`Return 0`** _come back from current context;_
+* **`Return 0`** _come back from the current context;_
 
 ***
 
