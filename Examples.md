@@ -8,9 +8,10 @@
     .code
     0: InitVar 0
     1: PushConst 0
-    2: LoadVar 0
+    2: PushConst 1
     3: Add 0
-    4: Return 0
+    4: LoadVar 0
+    5: Return 0
     .entrypoint
     0
     
