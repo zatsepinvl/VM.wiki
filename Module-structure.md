@@ -61,6 +61,7 @@ Body:
 `<id function>: <entry point>:<arguments count>:<local variable count>`
 
 Example:
+
     .function
     0: 1:0:1
 
