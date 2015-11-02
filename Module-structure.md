@@ -58,16 +58,10 @@ Example:
  
 Body: 
 
-`<id function>: <entry point>`
+`<id function>: <entry point>:<arguments count>:<local variable count>`
 
-Example: 
-
-    .code    
-    0: PushConst 0
-    1: LoadVar 0
-    2: Return 0
-    4: Call 0
-    .entrypoint
-    4
+Example:
+    .function
+    0: 1:0:1
 
 ***
