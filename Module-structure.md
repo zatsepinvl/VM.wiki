@@ -11,10 +11,6 @@ Body:
 
 Example: 
 
-`      .constant 
-       number:21   
-        string:"superString"    
-       bool:true   
-`
+`.constant    number:21    string:"superString"     bool:true`
 
 ***
