@@ -1,4 +1,6 @@
-**1. var a = 1+4;**
+**JavaScript**
+**1.**
+    var a = 1+4;
 
     .constant    
     0 number:1    
@@ -14,4 +16,5 @@
     5: Return 0
     .entrypoint
     0
-    
+
+**2. var c=**
