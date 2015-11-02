@@ -21,6 +21,8 @@ VM code:
     .entrypoint
     0
 
+***
+
 **2.**
 
 JS code:
