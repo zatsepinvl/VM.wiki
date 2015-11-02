@@ -18,8 +18,6 @@ Example:
 
 ***
 
-## Module sctucture
-
 ### 2. Variables
  Header: 
 
