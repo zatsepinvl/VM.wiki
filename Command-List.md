@@ -20,6 +20,9 @@
 * **`JmpFalse <code id>`** _pop value from stack and move pointer to code id if it's false_
 * **`JmpTrue <code id>`** _pop value from stack and move pointer to code id if it's true_
 * **`Jmp <code id>`** _move pointer to code id_
+
+***
+
 ### Math
 * **`Add 0`** _pop two values from the stack, add it and push back;_
 * **`Mult 0`** _pop two values from the stack, multiply it and push back;_
