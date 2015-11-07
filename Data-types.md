@@ -4,6 +4,8 @@
 * **`bool`** _//true or false_
 * **`string`** _// "<all>"_
 
+***
+
 ### Variables
 
 * **`Number`**
