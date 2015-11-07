@@ -2,7 +2,7 @@
 
 * **`number`** _all numeric values_
 * **`bool`** _true or false_
-* **`string`** _"<everything>"_
+* **`string`** _" * "_
 
 ***
 
