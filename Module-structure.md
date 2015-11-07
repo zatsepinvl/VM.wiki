@@ -67,14 +67,14 @@ Example:
 
 ***
 
-### 2. Entry point
+### 5. Entry point
  Header: 
 
 `.entrypoint`
  
 Body: 
 
-`<id code>`
+`<code id>`
 
 Example:
 
