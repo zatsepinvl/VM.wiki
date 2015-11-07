@@ -1,10 +1,10 @@
-# Constants
+### Constants
 
-* number //all numeric values
-* bool //true or false
-* string // "<all>"
+* number _//all numeric values_
+* bool _//true or false_
+* string _// "<all>"_
 
-# Variables
+### Variables
 
 * Number
 * String
