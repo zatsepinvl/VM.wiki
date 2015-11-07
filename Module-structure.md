@@ -66,3 +66,17 @@ Example:
     0: 1,0,1
 
 ***
+
+### 2. Entry point
+ Header: 
+
+`.entrypoint`
+ 
+Body: 
+
+`<id code>`
+
+Example:
+
+    .entrypoint
+    1
