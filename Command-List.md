@@ -13,10 +13,10 @@
 ***
 
 ### Boolean
-* **`Greater 0`** _a>b_
-* **`GreaterEq 0`** _a>=b_
-* **`Less 0`** _a<b_
-* **`LessEq 0`** _a<=b_
+* **`Greater 0`** _pop two values (a and b) and push true if a>b or false if a<b_
+* **`GreaterEq 0`** _pop two values (a and b) and push true if a>=b or false if a<b_
+* **`Less 0`** _pop two values (a and b) and push true if a<b or false if a>b_
+* **`LessEq 0`** _pop two values (a and b) and push true if a<=b or false if a>b_
 * **`JmpFalse <code id>`** _pop value from stack and move pointer to code id if it's false_
 * **`JmpTrue <code id>`** _pop value from stack and move pointer to code id if it's true_
 * **`Jmp <code id>`** _move pointer to code id_
