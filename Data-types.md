@@ -1,8 +1,8 @@
 ### Constants
 
 * **`number`** _all numeric values_
-* **`bool`** _//true or false_
-* **`string`** _// "<all>"_
+* **`bool`** _true or false_
+* **`string`** _"<everything>"_
 
 ***
 
