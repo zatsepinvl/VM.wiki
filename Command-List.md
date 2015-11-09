@@ -3,7 +3,6 @@
 
 ### General
 * **`PushConst <id>`** _push constant into the stack;_
-* **`InitVar <id>`** _initialize variable in VM memory;_
 * **`LoadVar <id>`**  _pop value from stack and assign it to the varialbe;_
 * **`PushVar <id>`** _push variable into the stack;_
 * **`PushArgNum <value>`** _push number of function arguments (must be before function call);_
