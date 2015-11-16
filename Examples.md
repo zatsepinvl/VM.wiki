@@ -53,10 +53,14 @@ JS code:
     }
     
 VM code:
-    .const
-    0: number:1
-    .variable
-    0
+
     .code
-    0: Call 0
-    1: 
+    0: PushArgsNum 0
+    1: Call A
+    2: Function 0
+    3: PushConst 1
+    4: LoadVar a
+    5: Return 0
+    6: Return 0
+    .function
+    A 2:0
