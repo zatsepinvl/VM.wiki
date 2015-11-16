@@ -27,21 +27,15 @@ JS code:
 
 VM code:
 
-    .constant
-    1: number:1
-    2: number:1
-    .variable
-    3
     .code
-    0: InitVar 0
     1: PushConst 0
-    2: LoadVar 0
-    3: InitVar 1
-    4: PushConst 1
-    5: LoadVar 1
-    6: InitVar 2
+    2: LoadVar a
+    3: PushConst 1
+    4: LoadVar b
+    5: PushVar a
+    6: PushVar b
     7: Mult 0
-    8: LoadVar 2
+    8: LoadVar c
     9: Return 0
     .entrypoint
     0 
