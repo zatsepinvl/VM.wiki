@@ -28,15 +28,15 @@ JS code:
 VM code:
 
     .code
-    1: PushConst 0
-    2: LoadVar a
-    3: PushConst 1
-    4: LoadVar b
-    5: PushVar a
-    6: PushVar b
-    7: Mult 0
-    8: LoadVar c
-    9: Return 0
+    0: PushConst 0
+    1: LoadVar a
+    2: PushConst 1
+    3: LoadVar b
+    4: PushVar a
+    5: PushVar b
+    6: Mult 0
+    7: LoadVar c
+    8: Return 0
     .entrypoint
     0 
 
