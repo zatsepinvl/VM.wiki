@@ -22,15 +22,15 @@ VM code:
 JS code:
 
     var a=1;
-    var b=1;
+    var b=2;
     var c=a*b;
 
 VM code:
 
     .code
-    0: PushConst 0
+    0: PushConst 1
     1: LoadVar a
-    2: PushConst 1
+    2: PushConst 2
     3: LoadVar b
     4: PushVar a
     5: PushVar b
@@ -60,8 +60,8 @@ VM code:
     2: Function 0
     3: PushConst 1
     4: LoadVar a
-    5: Return 0
-    6: Return 0
+    5: Return undefined
+    6: Return undefined
     .function
     A 2:0
     .entrypoint
