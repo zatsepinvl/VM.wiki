@@ -64,3 +64,5 @@ VM code:
     6: Return 0
     .function
     A 2:0
+    .entrypoint
+    0
