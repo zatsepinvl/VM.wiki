@@ -46,23 +46,26 @@ VM code:
 
 JS code:
 
-    A();
-    function A()
+    A(1,1);
+    function A(b)
     {
-       var a = 1;
+       var a = b+1;
     }
     
 VM code:
 
     .code
-    0: PushArgsNum 0
-    1: Call A
-    2: Function 0
-    3: PushConst 1
-    4: LoadVar a
-    5: Return undefined
+    0: PushFunc 1
+    1: LoadVar b
+    2: PushConst 1
+    3: PushVar b
+    4: Add 0
+    5: LoadVar a
     6: Return undefined
-    .function
-    A 2:0
+    7: LoadVar A
+    8: PushConst 1
+    9: PushConst 1
+    10: PushArgCount 2
+    11: Call A
     .entrypoint
     0
