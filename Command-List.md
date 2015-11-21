@@ -1,12 +1,12 @@
 ## Command List: 
-> ("id" means identifier in an appropriate memory-table)
 
 ### General
-* **`PushConst <id>`** _push constant into the stack;_
-* **`LoadVar <id>`**  _pop value from stack and assign it to the varialbe;_
-* **`PushVar <id>`** _push variable into the stack;_
+* **`PushConst <value>`** _push constant into the stack;_
+* **`LoadVar <var_name>`**  _pop value from stack and assign it to the varialbe;_
+* **`PushVar <var_name>`** _push variable into the stack;_
+* **`PushFunc <arg_count>`** _push function in the stack;_
 * **`PushArgNum <value>`** _push number of function arguments (must be before function call);_
-* **`Call <function_id>`** _call function;_
+* **`Call <var_name>`** _call function;_
 * **`Return 0`** _come back from the current context;_
 
 ***
