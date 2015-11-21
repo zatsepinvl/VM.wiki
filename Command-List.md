@@ -8,6 +8,7 @@
 * **`PushArgNum <value>`** _push number of function arguments (must be before function call);_
 * **`Call <var_name>`** _call function;_
 * **`Return 0`** _come back from the current context;_
+* **`Jmp <code id>`** _move pointer to code id_
 
 ***
 
@@ -22,7 +23,6 @@
 * **`NotStrictEqual 0`** _pop two values (a and b) and push true if a!==b or false if a===b_
 * **`JmpFalse <code id>`** _pop value from stack and move pointer to code id if it's false_
 * **`JmpTrue <code id>`** _pop value from stack and move pointer to code id if it's true_
-* **`Jmp <code id>`** _move pointer to code id_
 
 ***
 
