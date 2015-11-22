@@ -52,7 +52,15 @@ JS code:
     {
        var a = b+1;
     }
-    
+
+    or
+
+    var A = function(b) 
+    {
+       var a = b+1;
+    }
+    A(1,1);
+
 VM code:
 
     PushFunc 1
