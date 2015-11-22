@@ -47,11 +47,12 @@ VM code:
 
 JS code:
 
-    A(1,1);
+    
     function A(b)
     {
        var a = b+1;
     }
+    A(1,1);
 
     or
 
