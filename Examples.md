@@ -6,11 +6,11 @@ JS code:
 
 VM code:
 
-    PushConst 1
-    PushConst 4
+    Push 1
+    Push 4
     Add 0
-    LoadVar a
-    PushConst undefined
+    Load a
+    Push undefined
     Return 0
 
 ***
@@ -26,15 +26,15 @@ JS code:
 VM code:
 
     .code
-    PushConst 1
-    LoadVar a
-    PushConst 2
-    LoadVar b
-    PushVar a
-    PushVar b
+    Push 1
+    Load a
+    Push 2
+    Load b
+    Push a
+    Push b
     Mult 0
-    LoadVar c
-    PushConst undefined
+    Load c
+    Push undefined
     Return 0
 
 ***
@@ -52,17 +52,17 @@ JS code:
 VM code:
 
     PushFunc 1
-    LoadVar b
-    PushConst 1
-    PushVar b
+    Load b
+    Push 1
+    Push b
     Add 0
-    LoadVar a
-    PushConst undefined
+    Load a
+    Push undefined
     Return 0
-    LoadVar A
-    PushConst 1
-    PushConst 1
+    Load A
+    Push 1
+    Push 1
     PushArgCount 2
     Call A
-    PushConst undefined
+    Push undefined
     Return 0
