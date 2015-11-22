@@ -1,6 +1,7 @@
 ## Command List: 
 
 ### General
+* **`Init <var_name>`** _initialize varialbe into the VM memory;_
 * **`Push <value>`** _push value into the stack;_
 * **`Load <var_name>`**  _pop value from stack and assign it to the varialbe;_
 * **`PushFunc <arg_count>`** _push function in the stack;_
