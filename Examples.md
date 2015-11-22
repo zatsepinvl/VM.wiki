@@ -10,7 +10,7 @@ VM code:
     PushConst 4
     Add 0
     LoadVar a
-    Return 0
+    Return undefined
 
 ***
 
@@ -33,7 +33,7 @@ VM code:
     PushVar b
     Mult 0
     LoadVar c
-    Return 0
+    Return undefined
 
 ***
 
@@ -61,3 +61,4 @@ VM code:
     PushConst 1
     PushArgCount 2
     Call A
+    Return undefined
