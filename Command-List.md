@@ -1,9 +1,8 @@
 ## Command List: 
 
 ### General
-* **`PushConst <value>`** _push constant into the stack;_
-* **`LoadVar <var_name>`**  _pop value from stack and assign it to the varialbe;_
-* **`PushVar <var_name>`** _push variable into the stack;_
+* **`Push <value>`** _push value into the stack;_
+* **`Load <var_name>`**  _pop value from stack and assign it to the varialbe;_
 * **`PushFunc <arg_count>`** _push function in the stack;_
 * **`PushArgNum <value>`** _push number of function arguments (must be before function call);_
 * **`Call <var_name>`** _call function;_
