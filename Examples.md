@@ -26,7 +26,6 @@ JS code:
 
 VM code:
 
-    .code
     Init a
     Push 1
     Load a
