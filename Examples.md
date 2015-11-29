@@ -41,7 +41,7 @@ VM code:
     (2)Push a
     (3)Push 5
     (4)Less 0
-    (5)JmpFalse 
+    (5)JmpFalse 11
     (6)Push 1
     (7)Push a
     (8)Add 0
