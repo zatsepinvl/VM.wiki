@@ -50,7 +50,7 @@ VM code:
     (11)Push indefined
     (12)Return 0  
 
-* values in round brackets are just for helping in counting code lines and mustn't be in a real VM code.
+(*) values in round brackets are just for helping in counting code lines and mustn't be in a real VM code.
 ***
 
 
