@@ -27,6 +27,7 @@ VM code:
 **2. While**
 
 JS code:
+
     a = 1;
     while(a < 5)
     {
