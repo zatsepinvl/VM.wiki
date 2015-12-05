@@ -40,15 +40,14 @@ VM code:
     (1)Load a
     (2)Push a
     (3)Push 5
-    (4)Less 0
-    (5)JmpFalse 11
+    (4)Less
+    (5)JmpFalse 6
     (6)Push 1
     (7)Push a
-    (8)Add 0
+    (8)Add
     (9)Load a
-    (10)Jmp 2
+    (10)JmpAbs 2
     (11)Push indefined
-    (12)Return 0  
 
 (*) values in round brackets are just for helping in counting code lines and mustn't be in a real VM code.
 ***
@@ -75,21 +74,64 @@ JS code:
 
 VM code:
 
-    PushFunc 1
+    PushAddr 2
+    Jmp 9
     Init b
     Load b
     Push 1
     Push b
-    Add 0
+    Add
     Init a
     Load a
-    Push undefined
-    Return 0
+    Return undefined
     Init A
     Load A
     Push 1
     Push 1
-    PushArgCount 2
     Call A
-    Push undefined
-    Return 0
+    Pop
+
+***
+
+**4. Properties**
+
+JS code:
+
+    
+    a = new Object(); (or {} )
+    a.b=1;
+
+    or
+
+    a = { b: 1 };
+
+VM code:
+
+    PushObject
+    Load a
+    Push 1
+    Push a
+    LoadProp "b"
+
+***
+
+
+**5. Arrays**
+
+JS code:
+
+    
+    a = new Array(); (or [] )
+    a[0] = 1;
+
+    or
+
+    a = [ 1 ];
+
+VM code:
+
+    PushArray
+    Load a
+    Push 1
+    Push a
+    LoadProp 1
