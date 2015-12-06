@@ -14,6 +14,9 @@ VM code:
       
       PushAddr 2
       Jmp 
+
+support code:
+
       Push <need arguments count (= nac)> //in this case nac=2
       Subt //we have already push in the stack sent arguments count (= sac), in this case sac = 4
       Load subt //the name "subt" of variable is just for example
