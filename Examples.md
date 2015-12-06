@@ -93,7 +93,7 @@ VM code:
 
 ***
 
-**4. Properties**
+**4. Objects**
 
 JS code:
 
