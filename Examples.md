@@ -45,7 +45,7 @@ VM code:
     (8)Add
     (9)Load a
     (10)JmpAbs 2
-    (11)Push indefined
+    (11)Push undefined
 
 (*) values in round brackets are just for helping in counting code lines and mustn't be in a real VM code.
 ***
