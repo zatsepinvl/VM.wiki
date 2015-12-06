@@ -14,8 +14,8 @@ VM code:
       
       PushAddr 2
       Jmp 31
-
-support code:
+      
+      //suppoort code:
 
       Push <need arguments count (= nac)> //in this case nac=2
       Subt //we have already push in the stack sent arguments count (= sac), in this case sac = 4
@@ -40,6 +40,7 @@ support code:
       Subt 
       Jmp -8
 
+      //finish support code
 
       Init b
       Load b
