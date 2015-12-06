@@ -33,12 +33,13 @@ VM code:
       Push subt
       Push 0
       Less
-      JmpFalse 6 //here we chack if the nac > sac and push in stack undefined value's
+      JmpFalse 7 //here we chack if the nac > sac and push in stack undefined value's
       Push undefined
       Push subt
       Push 1
-      Subt 
-      Jmp -8
+      Add 
+      Load subt
+      Jmp -9
 
       //finish support code
 
