@@ -26,7 +26,7 @@
 ### Boolean
 * **`Greater`** _pop two values (a and b) and push true if a > b or false if a < b_
 * **`GreaterEq`** _pop two values (a and b) and push true if a >= b or false if a < b_
-* **`Less`** _pop two values (a and b) and push true if a < b or false if a > b _
+* **`Less`** _pop two values (a and b) and push true if a < b or false if a > b_
 * **`LessEq`** _pop two values (a and b) and push true if a <= b or false if a > b_
 * **`Equal`** _pop two values (a and b) and push true if a == b or false if a != b_
 * **`NotEqual`** _pop two values (a and b) and push true if a != b or false if a == b_
