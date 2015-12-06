@@ -23,7 +23,7 @@ VM code:
       Push subt
       Push 0
       Greater
-      JmpFalse 7 //here we chack if the nac < sac and pop uneeded values from the stack
+      JmpFalse 7 //here we chack if the nac < sac and pop unnecessary values from the stack
       Pop
       Push subt
       Push 1
