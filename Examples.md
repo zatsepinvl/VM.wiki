@@ -56,26 +56,28 @@ VM code:
 JS code:
 
     
-    function A(b)
+    function A(a,b)
     {
-       var a = b+1;
+       a = b+1;
     }
     A(1,1);
 
     or
 
-    var A = function(b) 
+    var A = function(a,b) 
     {
-       var a = b+1;
+       a = b+1;
     }
     A(1,1);
 
 VM code:
 
     PushAddr 2
-    Jmp 9
+    Jmp 11
     Init b
     Load b
+    Init a
+    Load a
     Push 1
     Push b
     Add
