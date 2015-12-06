@@ -6,7 +6,7 @@
 * **`Load <var_name>`**  _pop value from stack and assign it to the varialbe;_
 * **`PushAddr <first_code_id>`** _push function in the stack;_
 * **`Call <var_name>`** _call function;_
-* **`Return <value>`** _come back from the current context and add to the stack value;_
+* **`Return`** _come back from the current context;_
 * **`Pop`** _just pop a value from the stack;_
 
 
