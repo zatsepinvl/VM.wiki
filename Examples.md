@@ -19,8 +19,6 @@ VM code:
     Mult 0
     Init c
     Load c
-    Push undefined
-    Return 0
 
 ***
 
@@ -83,7 +81,8 @@ VM code:
     Add
     Init a
     Load a
-    Return undefined
+    Push undefined
+    Return
     Init A
     Load A
     Push 1
