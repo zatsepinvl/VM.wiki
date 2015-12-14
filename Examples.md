@@ -101,6 +101,7 @@ JS code:
     
     a = new Object(); (or {} )
     a.b=1;
+    var c = a.b;
 
     or
 
@@ -114,6 +115,12 @@ VM code:
     Push "b"
     Push 1
     LoadProp
+    Push a
+    Push "b"
+    PushProp
+    Init c
+    Load c
+
 
 ***
 
