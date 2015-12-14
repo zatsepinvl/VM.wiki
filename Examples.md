@@ -45,7 +45,7 @@ VM code:
     (8)Add
     (9)Load a
     (10)JmpAbs 2
-    (11)Push undefined
+    (11)Stop
 
 (*) values in round brackets are just for helping in counting code lines and mustn't be in a real VM code.
 ***
@@ -110,9 +110,10 @@ VM code:
 
     PushObject
     Load a
-    Push 1
     Push a
-    LoadProp "b"
+    Push "b"
+    Push 1
+    LoadProp
 
 ***
 
