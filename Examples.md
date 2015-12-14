@@ -134,6 +134,7 @@ VM code:
 
     PushArray
     Load a
-    Push 1
     Push a
-    LoadProp 1
+    Push 0
+    Push 1
+    LoadProp
