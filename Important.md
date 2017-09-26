@@ -1,6 +1,6 @@
 ## Important
 
-There is available to send no-limited amount of arguments in a function in JavaScript. To provide this, You should generate this code before any function disctiption.
+It's available to send no-limited amount of arguments in a function in JavaScript. To provide it, You should generate this code before any function disctiption.
 
 JS code: 
 
